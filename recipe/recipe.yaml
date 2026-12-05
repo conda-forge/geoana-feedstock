@@ -12,7 +12,7 @@ source:
   sha256: cc83c4cd2e3031f0ac71feb5b280636ac82d8c50f025185860f54450eb4dfba0
 
 build:
-  number: 0
+  number: 1
   skip:
     - match(python, "<" ~ python_min)
     # the abi3 build is made once on python_min and covers every later (non-freethreading) python
